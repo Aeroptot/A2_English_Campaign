@@ -114,6 +114,12 @@ body[data-screen="after"] .cards--before{opacity:0;transform:translateY(-1.4vh) 
   background:var(--yellow);border:3px solid var(--ink);border-radius:4px;
   transform:rotate(-3.5deg);box-shadow:2px 2px 0 rgba(27,27,58,.18);
 }
+.fridge__hit{
+  position:absolute;inset:0;z-index:4;background:none;border:0;padding:0;
+  cursor:pointer;border-radius:26px;color:transparent;font-size:0;
+}
+.fridge__hit:focus-visible{outline:3px solid var(--pink);outline-offset:5px}
+body[data-screen="after"] .fridge__hit{pointer-events:none}
 body[data-screen="after"] .front--l{transform:rotateY(-112deg)}
 body[data-screen="after"] .front--r{transform:rotateY(112deg)}
 
@@ -778,12 +784,14 @@ body[data-screen="after"] .back{opacity:1;pointer-events:auto;transform:none}
       </svg>
     </div>
 
-    <button class="front front--l" id="openFridge" type="button" aria-label="Open the fridge to see the fix">
+    <div class="front front--l" aria-hidden="true">
       <span class="front__handle"></span>
-    </button>
+    </div>
     <div class="front front--r" aria-hidden="true">
       <span class="front__handle"></span>
     </div>
+
+    <button class="fridge__hit" id="openFridge" type="button" aria-label="Open the fridge to see the fix"></button>
 
     <div class="door door--l">
       <span class="door__handle"></span>

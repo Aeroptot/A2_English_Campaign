@@ -1,26 +1,44 @@
-# Free Fridge For Everyone — 怎么打开
+# Free Fridge For Everyone
 
-**双击 `index.html` 就能看。** 不用装任何东西，不用联网。
+A two-screen campaign webpage about the shared fridge in our school dorm.
 
-## 怎么操作
+**Before** — four things go wrong with the fridge: it is messy, it has no space,
+people lose their items, and drinks leak.
+**After** — click the fridge door. It opens, and the same four cards become
+four things every dorm student can do about it.
 
-1. 第一屏是 Before：四张毛病卡 + 中间一台关着的冰箱。
-2. 点冰箱门，或者点下面那个 **Click to open** 的黑色按钮。
-3. 冰箱门打开，四张卡翻成解决办法，这就是第二屏 After。
-4. 右上角的 **← Back** 回第一屏；按 `Esc` 也行。
+## Open it
 
-## 注意
+Double-click `index.html`. That is all — no installation, no internet needed.
 
-- 手机**竖着**拿会提示"横过来"，因为这个页面是两屏并排的，横屏才放得下。
-- 换电脑、换投影仪会自动按屏幕大小缩放，不会出现滚动条。
+The whole website is one file. Every illustration is drawn in code, so there are
+no external images to load.
 
-## 文件说明
+## How it works
 
-| 文件 | 是什么 |
+1. The first screen shows four problem cards around a closed fridge.
+2. Click the fridge door, or the **Click to open** button.
+3. The two fridge doors swing open, the cards flip to the solutions, and the
+   fridge shows a tidy inside.
+4. **Back** in the top right corner, or the `Esc` key, returns to the first screen.
+
+## Files
+
+| File | What it is |
 |---|---|
-| `index.html` | 整个网站，就这一个文件。所有图片是代码画的，没有外部文件。 |
-| `previews/` | 两张效果图，交作业或给别人看的时候可以用。 |
+| `index.html` | The whole website |
+| `previews/` | Screenshots of both screens |
+| `.github/workflows/pages.yml` | Publishes the site to GitHub Pages |
 
-## 以后要改文字
+Live version: https://aeroptot.github.io/A2_English_Campaign/
 
-用任何文本编辑器打开 `index.html`，搜你要改的那句英文，直接改。比如搜 `Stick your name on your items.`
+## Changing the words
+
+Open `index.html` in any text editor and search for the sentence you want to
+change, for example `Stick your name on your items.`
+
+## Notes
+
+- The layout is two screens side by side, so on a phone held upright the page
+  asks you to turn it sideways. Landscape works.
+- If the page is resized, everything scales to fit. There is nothing to scroll.

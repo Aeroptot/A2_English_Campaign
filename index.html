@@ -125,9 +125,9 @@ body[data-screen="after"] .front--r{transform:rotateY(112deg)}
 
 /* ---------- big doors : separated from the fridge ---------- */
 .door{
-  position:absolute;top:50%;width:30vw;height:74vh;margin-top:-37vh;
-  display:flex;flex-direction:column;gap:1.6vh;
-  padding:1.2vh 1.4vw;
+  position:absolute;top:50%;width:33vw;height:76vh;margin-top:-38vh;
+  display:flex;flex-direction:column;gap:1vh;
+  padding:1vh 1.3vw;
   background:linear-gradient(160deg,#FFFDF7 0%,#F2E6D3 100%);
   border:5px solid var(--ink);
   opacity:0;pointer-events:none;
@@ -135,17 +135,21 @@ body[data-screen="after"] .front--r{transform:rotateY(112deg)}
   backface-visibility:hidden;overflow:hidden;
 }
 .door--l{
-  right:calc(100% + 3.4vw);transform-origin:100% 50%;transform:rotateY(80deg);
+  right:calc(100% + 2.4vw);transform-origin:100% 50%;transform:rotateY(80deg);
   border-radius:26px 0 0 26px;
   box-shadow:inset -16px 0 26px -18px rgba(27,27,58,.5), 14px 14px 0 rgba(27,27,58,.10);
 }
 .door--r{
-  left:calc(100% + 3.4vw);transform-origin:0% 50%;transform:rotateY(-80deg);
+  left:calc(100% + 2.4vw);transform-origin:0% 50%;transform:rotateY(-80deg);
   border-radius:0 26px 26px 0;
   box-shadow:inset 16px 0 26px -18px rgba(27,27,58,.5), 14px 14px 0 rgba(27,27,58,.10);
 }
 body[data-screen="after"] .door--l{opacity:1;transform:rotateY(22deg)}
 body[data-screen="after"] .door--r{opacity:1;transform:rotateY(-22deg)}
+.door .card__img{aspect-ratio:2 / 1}
+.door .card__txt{padding:.6vh .9vw}
+.door .card__title{font-size:clamp(11px,1.45vw,21px)}
+.door .card__desc{font-size:clamp(10px,1.25vw,18px);line-height:1.2}
 .door__handle{
   position:absolute;top:50%;width:10px;height:20%;border-radius:5px;
   background:var(--ink);opacity:.85;
@@ -568,72 +572,66 @@ body[data-screen="after"] .back{opacity:1;pointer-events:auto;transform:none}
     <rect x="0" y="184" width="560" height="3" fill="#A6C9E2"/>
     <rect x="0" y="264" width="560" height="10" fill="#C6E0F2"/>
     <rect x="0" y="264" width="560" height="3" fill="#A6C9E2"/>
-    <g transform="translate(25.0 96)"><g color="#FF6B6B"><use href="#i-tub" x="-31" y="-48" width="62" height="48"/></g></g>
-    <use href="#i-label" x="8.0" y="64.3" width="34" height="22"/>
-    <g transform="translate(80.0 96)"><g color="#FF9F1C"><use href="#i-jar" x="-24" y="-58" width="48" height="58"/></g></g>
-    <use href="#i-label" x="63.0" y="57.7" width="34" height="22"/>
-    <g transform="translate(126.0 96)"><g color="#FFC93C"><use href="#i-carton" x="-22" y="-68" width="44" height="68"/></g></g>
-    <use href="#i-label" x="109.0" y="51.1" width="34" height="22"/>
-    <g transform="translate(179.0 96)"><g color="#5BD97C"><use href="#i-tub" x="-31" y="-48" width="62" height="48"/></g></g>
-    <use href="#i-label" x="162.0" y="64.3" width="34" height="22"/>
-    <g transform="translate(241.0 96)"><g color="#2EC4B6"><use href="#i-bag" x="-31" y="-72" width="62" height="72"/></g></g>
-    <use href="#i-label" x="224.0" y="48.5" width="34" height="22"/>
-    <g transform="translate(303.0 96)"><g color="#4CC9F0"><use href="#i-tub" x="-31" y="-48" width="62" height="48"/></g></g>
-    <use href="#i-label" x="286.0" y="64.3" width="34" height="22"/>
-    <g transform="translate(356.0 96)"><g color="#3A6EA5"><use href="#i-carton" x="-22" y="-68" width="44" height="68"/></g></g>
-    <use href="#i-label" x="339.0" y="51.1" width="34" height="22"/>
-    <g transform="translate(409.0 96)"><g color="#9B5DE5"><use href="#i-tub" x="-31" y="-48" width="62" height="48"/></g></g>
-    <use href="#i-label" x="392.0" y="64.3" width="34" height="22"/>
-    <g transform="translate(464.0 96)"><g color="#FFFFFF"><use href="#i-jar" x="-24" y="-58" width="48" height="58"/></g></g>
-    <use href="#i-label" x="447.0" y="57.7" width="34" height="22"/>
-    <g transform="translate(510.0 96)"><g color="#C9D2E0"><use href="#i-carton" x="-22" y="-68" width="44" height="68"/></g></g>
-    <use href="#i-label" x="493.0" y="51.1" width="34" height="22"/>
-    <g transform="translate(563.0 96)"><g color="#FF6B6B"><use href="#i-tub" x="-31" y="-48" width="62" height="48"/></g></g>
-    <use href="#i-label" x="546.0" y="64.3" width="34" height="22"/>
-    <g transform="translate(25.0 184)"><g color="#FF9F1C"><use href="#i-tub" x="-31" y="-48" width="62" height="48"/></g></g>
-    <use href="#i-label" x="8.0" y="152.3" width="34" height="22"/>
-    <g transform="translate(80.0 184)"><g color="#FFC93C"><use href="#i-jar" x="-24" y="-58" width="48" height="58"/></g></g>
-    <use href="#i-label" x="63.0" y="145.7" width="34" height="22"/>
-    <g transform="translate(126.0 184)"><g color="#5BD97C"><use href="#i-carton" x="-22" y="-68" width="44" height="68"/></g></g>
-    <use href="#i-label" x="109.0" y="139.1" width="34" height="22"/>
-    <g transform="translate(179.0 184)"><g color="#2EC4B6"><use href="#i-tub" x="-31" y="-48" width="62" height="48"/></g></g>
-    <use href="#i-label" x="162.0" y="152.3" width="34" height="22"/>
-    <g transform="translate(241.0 184)"><g color="#4CC9F0"><use href="#i-bag" x="-31" y="-72" width="62" height="72"/></g></g>
-    <use href="#i-label" x="224.0" y="136.5" width="34" height="22"/>
-    <g transform="translate(303.0 184)"><g color="#3A6EA5"><use href="#i-tub" x="-31" y="-48" width="62" height="48"/></g></g>
-    <use href="#i-label" x="286.0" y="152.3" width="34" height="22"/>
-    <g transform="translate(356.0 184)"><g color="#9B5DE5"><use href="#i-carton" x="-22" y="-68" width="44" height="68"/></g></g>
-    <use href="#i-label" x="339.0" y="139.1" width="34" height="22"/>
-    <g transform="translate(409.0 184)"><g color="#FFFFFF"><use href="#i-tub" x="-31" y="-48" width="62" height="48"/></g></g>
-    <use href="#i-label" x="392.0" y="152.3" width="34" height="22"/>
-    <g transform="translate(464.0 184)"><g color="#C9D2E0"><use href="#i-jar" x="-24" y="-58" width="48" height="58"/></g></g>
-    <use href="#i-label" x="447.0" y="145.7" width="34" height="22"/>
-    <g transform="translate(510.0 184)"><g color="#FF6B6B"><use href="#i-carton" x="-22" y="-68" width="44" height="68"/></g></g>
-    <use href="#i-label" x="493.0" y="139.1" width="34" height="22"/>
-    <g transform="translate(563.0 184)"><g color="#FF9F1C"><use href="#i-tub" x="-31" y="-48" width="62" height="48"/></g></g>
-    <use href="#i-label" x="546.0" y="152.3" width="34" height="22"/>
-    <g transform="translate(25.0 264)"><g color="#FFC93C"><use href="#i-tub" x="-31" y="-48" width="62" height="48"/></g></g>
-    <use href="#i-label" x="8.0" y="232.3" width="34" height="22"/>
-    <g transform="translate(80.0 264)"><g color="#5BD97C"><use href="#i-jar" x="-24" y="-58" width="48" height="58"/></g></g>
-    <use href="#i-label" x="63.0" y="225.7" width="34" height="22"/>
-    <g transform="translate(126.0 264)"><g color="#2EC4B6"><use href="#i-carton" x="-22" y="-68" width="44" height="68"/></g></g>
-    <use href="#i-label" x="109.0" y="219.1" width="34" height="22"/>
-    <g transform="translate(179.0 264)"><g color="#4CC9F0"><use href="#i-tub" x="-31" y="-48" width="62" height="48"/></g></g>
-    <use href="#i-label" x="162.0" y="232.3" width="34" height="22"/>
-    <g transform="translate(241.0 264)"><g color="#3A6EA5"><use href="#i-bag" x="-31" y="-72" width="62" height="72"/></g></g>
-    <use href="#i-label" x="224.0" y="216.5" width="34" height="22"/>
-    <g transform="translate(303.0 264)"><g color="#9B5DE5"><use href="#i-tub" x="-31" y="-48" width="62" height="48"/></g></g>
-    <use href="#i-label" x="286.0" y="232.3" width="34" height="22"/>
-    <g transform="translate(356.0 264)"><g color="#FFFFFF"><use href="#i-carton" x="-22" y="-68" width="44" height="68"/></g></g>
-    <use href="#i-label" x="339.0" y="219.1" width="34" height="22"/>
-    <g transform="translate(409.0 264)"><g color="#C9D2E0"><use href="#i-tub" x="-31" y="-48" width="62" height="48"/></g></g>
-    <use href="#i-label" x="392.0" y="232.3" width="34" height="22"/>
-    <g transform="translate(464.0 264)"><g color="#FF6B6B"><use href="#i-jar" x="-24" y="-58" width="48" height="58"/></g></g>
-    <use href="#i-label" x="447.0" y="225.7" width="34" height="22"/>
-    <g transform="translate(510.0 264)"><g color="#FF9F1C"><use href="#i-carton" x="-22" y="-68" width="44" height="68"/></g></g>
-    <use href="#i-label" x="493.0" y="219.1" width="34" height="22"/>
-    <g transform="translate(563.0 264)"><g color="#FFC93C"><use href="#i-tub" x="-31" y="-48" width="62" height="48"/></g></g>
-    <use href="#i-label" x="546.0" y="232.3" width="34" height="22"/>
+    <g transform="translate(37.0 96)"><g color="#FF6B6B"><use href="#i-tub" x="-31" y="-48" width="62" height="48"/></g></g>
+    <use href="#i-label" x="20.0" y="64.3" width="34" height="22"/>
+    <g transform="translate(92.0 96)"><g color="#FF9F1C"><use href="#i-jar" x="-24" y="-58" width="48" height="58"/></g></g>
+    <use href="#i-label" x="75.0" y="57.7" width="34" height="22"/>
+    <g transform="translate(138.0 96)"><g color="#FFC93C"><use href="#i-carton" x="-22" y="-68" width="44" height="68"/></g></g>
+    <use href="#i-label" x="121.0" y="51.1" width="34" height="22"/>
+    <g transform="translate(191.0 96)"><g color="#5BD97C"><use href="#i-tub" x="-31" y="-48" width="62" height="48"/></g></g>
+    <use href="#i-label" x="174.0" y="64.3" width="34" height="22"/>
+    <g transform="translate(253.0 96)"><g color="#2EC4B6"><use href="#i-bag" x="-31" y="-72" width="62" height="72"/></g></g>
+    <use href="#i-label" x="236.0" y="48.5" width="34" height="22"/>
+    <g transform="translate(315.0 96)"><g color="#4CC9F0"><use href="#i-tub" x="-31" y="-48" width="62" height="48"/></g></g>
+    <use href="#i-label" x="298.0" y="64.3" width="34" height="22"/>
+    <g transform="translate(368.0 96)"><g color="#3A6EA5"><use href="#i-carton" x="-22" y="-68" width="44" height="68"/></g></g>
+    <use href="#i-label" x="351.0" y="51.1" width="34" height="22"/>
+    <g transform="translate(421.0 96)"><g color="#9B5DE5"><use href="#i-tub" x="-31" y="-48" width="62" height="48"/></g></g>
+    <use href="#i-label" x="404.0" y="64.3" width="34" height="22"/>
+    <g transform="translate(476.0 96)"><g color="#FFFFFF"><use href="#i-jar" x="-24" y="-58" width="48" height="58"/></g></g>
+    <use href="#i-label" x="459.0" y="57.7" width="34" height="22"/>
+    <g transform="translate(522.0 96)"><g color="#C9D2E0"><use href="#i-carton" x="-22" y="-68" width="44" height="68"/></g></g>
+    <use href="#i-label" x="505.0" y="51.1" width="34" height="22"/>
+    <g transform="translate(37.0 184)"><g color="#FF6B6B"><use href="#i-tub" x="-31" y="-48" width="62" height="48"/></g></g>
+    <use href="#i-label" x="20.0" y="152.3" width="34" height="22"/>
+    <g transform="translate(92.0 184)"><g color="#FF9F1C"><use href="#i-jar" x="-24" y="-58" width="48" height="58"/></g></g>
+    <use href="#i-label" x="75.0" y="145.7" width="34" height="22"/>
+    <g transform="translate(138.0 184)"><g color="#FFC93C"><use href="#i-carton" x="-22" y="-68" width="44" height="68"/></g></g>
+    <use href="#i-label" x="121.0" y="139.1" width="34" height="22"/>
+    <g transform="translate(191.0 184)"><g color="#5BD97C"><use href="#i-tub" x="-31" y="-48" width="62" height="48"/></g></g>
+    <use href="#i-label" x="174.0" y="152.3" width="34" height="22"/>
+    <g transform="translate(253.0 184)"><g color="#2EC4B6"><use href="#i-bag" x="-31" y="-72" width="62" height="72"/></g></g>
+    <use href="#i-label" x="236.0" y="136.5" width="34" height="22"/>
+    <g transform="translate(315.0 184)"><g color="#4CC9F0"><use href="#i-tub" x="-31" y="-48" width="62" height="48"/></g></g>
+    <use href="#i-label" x="298.0" y="152.3" width="34" height="22"/>
+    <g transform="translate(368.0 184)"><g color="#3A6EA5"><use href="#i-carton" x="-22" y="-68" width="44" height="68"/></g></g>
+    <use href="#i-label" x="351.0" y="139.1" width="34" height="22"/>
+    <g transform="translate(421.0 184)"><g color="#9B5DE5"><use href="#i-tub" x="-31" y="-48" width="62" height="48"/></g></g>
+    <use href="#i-label" x="404.0" y="152.3" width="34" height="22"/>
+    <g transform="translate(476.0 184)"><g color="#FFFFFF"><use href="#i-jar" x="-24" y="-58" width="48" height="58"/></g></g>
+    <use href="#i-label" x="459.0" y="145.7" width="34" height="22"/>
+    <g transform="translate(522.0 184)"><g color="#C9D2E0"><use href="#i-carton" x="-22" y="-68" width="44" height="68"/></g></g>
+    <use href="#i-label" x="505.0" y="139.1" width="34" height="22"/>
+    <g transform="translate(37.0 264)"><g color="#FF6B6B"><use href="#i-tub" x="-31" y="-48" width="62" height="48"/></g></g>
+    <use href="#i-label" x="20.0" y="232.3" width="34" height="22"/>
+    <g transform="translate(92.0 264)"><g color="#FF9F1C"><use href="#i-jar" x="-24" y="-58" width="48" height="58"/></g></g>
+    <use href="#i-label" x="75.0" y="225.7" width="34" height="22"/>
+    <g transform="translate(138.0 264)"><g color="#FFC93C"><use href="#i-carton" x="-22" y="-68" width="44" height="68"/></g></g>
+    <use href="#i-label" x="121.0" y="219.1" width="34" height="22"/>
+    <g transform="translate(191.0 264)"><g color="#5BD97C"><use href="#i-tub" x="-31" y="-48" width="62" height="48"/></g></g>
+    <use href="#i-label" x="174.0" y="232.3" width="34" height="22"/>
+    <g transform="translate(253.0 264)"><g color="#2EC4B6"><use href="#i-bag" x="-31" y="-72" width="62" height="72"/></g></g>
+    <use href="#i-label" x="236.0" y="216.5" width="34" height="22"/>
+    <g transform="translate(315.0 264)"><g color="#4CC9F0"><use href="#i-tub" x="-31" y="-48" width="62" height="48"/></g></g>
+    <use href="#i-label" x="298.0" y="232.3" width="34" height="22"/>
+    <g transform="translate(368.0 264)"><g color="#3A6EA5"><use href="#i-carton" x="-22" y="-68" width="44" height="68"/></g></g>
+    <use href="#i-label" x="351.0" y="219.1" width="34" height="22"/>
+    <g transform="translate(421.0 264)"><g color="#9B5DE5"><use href="#i-tub" x="-31" y="-48" width="62" height="48"/></g></g>
+    <use href="#i-label" x="404.0" y="232.3" width="34" height="22"/>
+    <g transform="translate(476.0 264)"><g color="#FFFFFF"><use href="#i-jar" x="-24" y="-58" width="48" height="58"/></g></g>
+    <use href="#i-label" x="459.0" y="225.7" width="34" height="22"/>
+    <g transform="translate(522.0 264)"><g color="#C9D2E0"><use href="#i-carton" x="-22" y="-68" width="44" height="68"/></g></g>
+    <use href="#i-label" x="505.0" y="219.1" width="34" height="22"/>
   </g>
 
   <g id="ill-small">
@@ -799,14 +797,14 @@ body[data-screen="after"] .back{opacity:1;pointer-events:auto;transform:none}
         <div class="card__img"><svg viewBox="0 0 560 280" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Containers in a tidy fridge, each with a name label"><use href="#ill-label"/></svg></div>
         <div class="card__txt">
           <h2 class="card__title"><span class="dot" style="background:var(--pink)"></span>Write your name</h2>
-          <p class="card__desc">Stick your name on your items.</p>
+          <p class="card__desc">Stick your name on your items to protect them. Your name shows what is yours, so nobody takes them by mistake.</p>
         </div>
       </article>
       <article class="card">
         <div class="card__img"><svg viewBox="0 0 560 280" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Three lunchboxes with a heart above each one"><use href="#ill-care"/></svg></div>
         <div class="card__txt">
           <h2 class="card__title"><span class="dot" style="background:var(--yellow)"></span>Take care</h2>
-          <p class="card__desc">Look after other people's items.</p>
+          <p class="card__desc">Look after other people's items. Rearrange items neatly to save space, and check nothing is about to fall before you close the door.</p>
         </div>
       </article>
     </div>
@@ -817,14 +815,14 @@ body[data-screen="after"] .back{opacity:1;pointer-events:auto;transform:none}
         <div class="card__img"><svg viewBox="0 0 560 280" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Small items on the left with a green tick, giant boxes on the right with a red cross"><use href="#ill-small"/></svg></div>
         <div class="card__txt">
           <h2 class="card__title"><span class="dot" style="background:var(--blue)"></span>Small items only</h2>
-          <p class="card__desc">No big items in the fridge.</p>
+          <p class="card__desc">No big items in the fridge. Store fruit in plastic bags, not big cartons. Studies show that a fridge which is too full cools less well.</p>
         </div>
       </article>
       <article class="card">
         <div class="card__img"><svg viewBox="0 0 560 280" preserveAspectRatio="xMidYMid slice" role="img" aria-label="A few fresh containers on a clean shelf"><use href="#ill-soon"/></svg></div>
         <div class="card__txt">
           <h2 class="card__title"><span class="dot" style="background:var(--purple)"></span>Eat it soon</h2>
-          <p class="card__desc">Eat it soon to save more space</p>
+          <p class="card__desc">Eat your items soon to save more space. Take out anything that is past its expiry date.</p>
         </div>
       </article>
     </div>

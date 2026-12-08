@@ -70,9 +70,9 @@ body[data-screen="after"] .cards--before{opacity:0;transform:translateY(-1.4vh) 
   background:var(--paper);border:4px solid var(--ink);border-radius:18px;
   overflow:hidden;box-shadow:7px 7px 0 rgba(27,27,58,.13);
 }
-.card__img{flex:0 0 auto;aspect-ratio:2 / 1;background:var(--ice);border-bottom:4px solid var(--ink);overflow:hidden}
+.card__img{flex:0 1 auto;min-height:0;aspect-ratio:2 / 1;background:var(--ice);border-bottom:4px solid var(--ink);overflow:hidden}
 .card__img svg{width:100%;height:100%;display:block}
-.card__txt{padding:.85vh 1vw;flex:1;display:flex;flex-direction:column;justify-content:center}
+.card__txt{padding:.85vh 1vw;flex:1 0 auto;display:flex;flex-direction:column;justify-content:center}
 .card__title{
   font-family:var(--ui);font-weight:900;text-transform:uppercase;
   font-size:clamp(14px,1.65vw,26px);letter-spacing:.005em;line-height:1.1;
@@ -146,10 +146,10 @@ body[data-screen="after"] .front--r{transform:rotateY(112deg)}
 }
 body[data-screen="after"] .door--l{opacity:1;transform:rotateY(22deg)}
 body[data-screen="after"] .door--r{opacity:1;transform:rotateY(-22deg)}
-.door .card__img{aspect-ratio:2 / 1}
+.door .card__img{aspect-ratio:2.15 / 1}
 .door .card__txt{padding:.6vh .9vw}
-.door .card__title{font-size:clamp(11px,1.45vw,21px)}
-.door .card__desc{font-size:clamp(10px,1.25vw,18px);line-height:1.2}
+.door .card__title{font-size:clamp(11px,min(1.45vw,2.7vh),21px)}
+.door .card__desc{font-size:clamp(10px,min(1.25vw,2.3vh),18px);line-height:1.2}
 .door__handle{
   position:absolute;top:50%;width:10px;height:20%;border-radius:5px;
   background:var(--ink);opacity:.85;
